@@ -47,7 +47,7 @@ ecommerce-app/
    ```bash
    npm run dev      # development (auto-restart)  or:  npm start
    ```
-7. Open http://localhost:5000 – you will see the Login page.
+7. Open http://localhost:3000 – you will see the Login page.
    Demo login: `demo@shopease.com` / `Demo@1234` (or register a new account).
 
 ## API endpoints
